@@ -81,6 +81,4 @@ A modern portfolio website built using HTML, CSS, and JavaScript showcasing my p
 ---
 
 
----
 
-⭐ *If you like this project, don’t forget to star it!*
